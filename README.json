@@ -21,7 +21,7 @@
                 "open_issues": 193,
                 "owner": "enaqx",
                 "repo": "awesome-pentest",
-                "stars": 27876,
+                "stars": 27881,
                 "topics": [
                   "awesome",
                   "awesome-list"
@@ -45,7 +45,7 @@
                 "open_issues": 10,
                 "owner": "lissy93",
                 "repo": "personal-security-checklist",
-                "stars": 22909,
+                "stars": 22919,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -80,7 +80,7 @@
                 "open_issues": 72,
                 "owner": "carpedm20",
                 "repo": "awesome-hacking",
-                "stars": 17599,
+                "stars": 17608,
                 "topics": [
                   "awesome",
                   "hacking"
@@ -104,7 +104,7 @@
                 "open_issues": 3,
                 "owner": "sundowndev",
                 "repo": "hacker-roadmap",
-                "stars": 15741,
+                "stars": 15743,
                 "topics": [
                   "exploitation",
                   "frameworks",
@@ -136,10 +136,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-01-11T02:00:26Z",
-                "open_issues": 436,
+                "open_issues": 439,
                 "owner": "sbilly",
                 "repo": "awesome-security",
-                "stars": 15184,
+                "stars": 15188,
                 "topics": [
                   "awesome-list",
                   "security"
@@ -163,7 +163,7 @@
                 "open_issues": 16,
                 "owner": "juliocesarfort",
                 "repo": "public-pentesting-reports",
-                "stars": 9839,
+                "stars": 9840,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:41.540Z"
@@ -205,7 +205,7 @@
                 "open_issues": 23,
                 "owner": "onlurking",
                 "repo": "awesome-infosec",
-                "stars": 5801,
+                "stars": 5804,
                 "topics": [
                   "awesome",
                   "courses",
@@ -235,7 +235,7 @@
                 "open_issues": 94,
                 "owner": "fabacab",
                 "repo": "awesome-cybersecurity-blueteam",
-                "stars": 5685,
+                "stars": 5687,
                 "topics": [
                   "awesome-list",
                   "blue-team",
@@ -255,17 +255,24 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "A curated list of hacking environments where you can train your cyber skills legally and safely",
-                "homepage": "https://www.cyber-consult.org",
+                "description": "Free and legal hacking environments, labs and training material for practicing cybersecurity skills",
+                "homepage": "https://www.shenouda.nl",
                 "id": 78006975,
                 "language": null,
-                "license": "MIT",
-                "last_commit": "2026-09-17T07:49:09Z",
-                "open_issues": 1,
+                "license": "CC0-1.0",
+                "last_commit": "2026-11-30T09:42:31Z",
+                "open_issues": 0,
                 "owner": "joe-shenouda",
                 "repo": "awesome-cyber-skills",
-                "stars": 4824,
-                "topics": []
+                "stars": 4825,
+                "topics": [
+                  "awesome",
+                  "awesome-list",
+                  "cybersecurity",
+                  "infosec",
+                  "pentesting",
+                  "security"
+                ]
               },
               "first_seen": "2026-08-28T12:48:41.540Z"
             },
@@ -285,7 +292,7 @@
                 "open_issues": 2,
                 "owner": "coreb1t",
                 "repo": "awesome-pentest-cheat-sheets",
-                "stars": 4403,
+                "stars": 4404,
                 "topics": [
                   "awesome",
                   "cheatsheet",
@@ -314,7 +321,7 @@
                 "open_issues": 3,
                 "owner": "mgeeky",
                 "repo": "Penetration-Testing-Tools",
-                "stars": 3050,
+                "stars": 3051,
                 "topics": [
                   "cheatsheets",
                   "exploit",
@@ -368,10 +375,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-08-20T21:55:17Z",
-                "open_issues": 29,
+                "open_issues": 30,
                 "owner": "fabionoth",
                 "repo": "awesome-cyber-security",
-                "stars": 1989,
+                "stars": 1990,
                 "topics": [
                   "certification",
                   "cyber-security",
@@ -398,7 +405,7 @@
                 "open_issues": 2,
                 "owner": "okhosting",
                 "repo": "awesome-cyber-security",
-                "stars": 808,
+                "stars": 810,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:41.540Z"
@@ -419,7 +426,7 @@
                 "open_issues": 5,
                 "owner": "dhotrey",
                 "repo": "awesome-cybersec",
-                "stars": 198,
+                "stars": 199,
                 "topics": [
                   "bounty-hunters",
                   "bug-bounties",
@@ -515,7 +522,7 @@
                     "open_issues": 30,
                     "owner": "edoardottt",
                     "repo": "awesome-hacker-search-engines",
-                    "stars": 11578,
+                    "stars": 11584,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -650,7 +657,7 @@
                 "open_issues": 21,
                 "owner": "hslatman",
                 "repo": "awesome-industrial-control-system-security",
-                "stars": 2057,
+                "stars": 2056,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -842,10 +849,10 @@
                 "language": null,
                 "license": "GPL-3.0",
                 "last_commit": "2026-05-07T23:44:01Z",
-                "open_issues": 13,
+                "open_issues": 14,
                 "owner": "infosecn1nja",
                 "repo": "Red-Teaming-Toolkit",
-                "stars": 10911,
+                "stars": 10918,
                 "topics": [
                   "hacking",
                   "infosec",
@@ -871,7 +878,7 @@
                 "open_issues": 18,
                 "owner": "yeyintminthuhtut",
                 "repo": "Awesome-Red-Teaming",
-                "stars": 8165,
+                "stars": 8166,
                 "topics": [
                   "cobalt-strike",
                   "empire",
@@ -978,7 +985,7 @@
                 "open_issues": 8,
                 "owner": "JoasASantos",
                 "repo": "Awesome-Red-Team-Operations",
-                "stars": 1825,
+                "stars": 1827,
                 "topics": []
               },
               "first_seen": "2026-09-16T06:05:53.563Z"
@@ -1030,10 +1037,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-28T22:27:40Z",
-                "open_issues": 4,
+                "open_issues": 3,
                 "owner": "juice-shop",
                 "repo": "juice-shop",
-                "stars": 14577,
+                "stars": 14584,
                 "topics": [
                   "24pullrequests",
                   "application-security",
@@ -1069,7 +1076,7 @@
                 "open_issues": 32,
                 "owner": "qazbnm456",
                 "repo": "awesome-web-security",
-                "stars": 14115,
+                "stars": 14120,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1098,7 +1105,7 @@
                 "open_issues": 31,
                 "owner": "infoslack",
                 "repo": "awesome-web-hacking",
-                "stars": 7373,
+                "stars": 7375,
                 "topics": [
                   "appsec",
                   "hacking",
@@ -1133,7 +1140,7 @@
                 "open_issues": 0,
                 "owner": "Hari-prasaanth",
                 "repo": "Web-App-Pentest-Checklist",
-                "stars": 931,
+                "stars": 932,
                 "topics": [
                   "bug",
                   "bugbounty",
@@ -1254,7 +1261,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T08:49:28.353Z",
+    "last_updated": "2026-11-30T09:54:54.569Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of CyberSecurity Resources and some different Sub-Domains of CyberSecurity ",
@@ -1266,7 +1273,7 @@
       "open_issues": 3,
       "owner": "vatsalgupta67",
       "repo": "All-In-One-CyberSecurity-Resources",
-      "stars": 618,
+      "stars": 619,
       "topics": [
         "awesome",
         "awesome-list",
