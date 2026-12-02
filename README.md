@@ -156,23 +156,23 @@ A common updated repo for all, which  acts as a pyramid for various sub-sets, wa
 
 ## Simple GitHub CyberSecurity - Penetesting Repos
 
-* [Aweasome-Pentest](https://github.com/enaqx/awesome-pentest) ⭐ 27,888 | 🐛 196 | 📅 2026-07-25
-* [Personal-Security](https://github.com/Lissy93/personal-security-checklist) ⭐ 22,928 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01
-* [Awesome-Hacking](https://github.com/carpedm20/awesome-hacking) ⭐ 17,623 | 🐛 72 | 📅 2024-06-02
+* [Aweasome-Pentest](https://github.com/enaqx/awesome-pentest) ⭐ 27,902 | 🐛 197 | 📅 2026-07-25
+* [Personal-Security](https://github.com/Lissy93/personal-security-checklist) ⭐ 22,944 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01
+* [Awesome-Hacking](https://github.com/carpedm20/awesome-hacking) ⭐ 17,631 | 🐛 72 | 📅 2024-06-02
 * [Hacker-Roadmap](https://github.com/sundowndev/hacker-roadmap) ⚠️ Archived
-* [Awesome-Security](https://github.com/sbilly/awesome-security) ⭐ 15,194 | 🐛 440 | 📅 2026-01-11
-* [Public-Pentesting-Reports](https://github.com/juliocesarfort/public-pentesting-reports) ⭐ 9,840 | 🐛 16 | 🌐 HTML | 📅 2026-06-07
-* [Beginners-Network-Pentesting](https://github.com/hmaverickadams/Beginner-Network-Pentesting) ⭐ 6,412 | 🐛 14 | 📅 2022-09-21
-* [Awesome-Infosec](https://github.com/onlurking/awesome-infosec) ⭐ 5,806 | 🐛 23 | 📅 2026-08-28
+* [Awesome-Security](https://github.com/sbilly/awesome-security) ⭐ 15,197 | 🐛 441 | 📅 2026-01-11
+* [Public-Pentesting-Reports](https://github.com/juliocesarfort/public-pentesting-reports) ⭐ 9,844 | 🐛 16 | 🌐 HTML | 📅 2026-06-07
+* [Beginners-Network-Pentesting](https://github.com/hmaverickadams/Beginner-Network-Pentesting) ⭐ 6,410 | 🐛 14 | 📅 2022-09-21
+* [Awesome-Infosec](https://github.com/onlurking/awesome-infosec) ⭐ 5,807 | 🐛 23 | 📅 2026-08-28
 * [Awesome-Blue-Team-CyberSecurity](https://github.com/fabacab/awesome-cybersecurity-blueteam) ⭐ 5,692 | 🐛 95 | 📅 2024-07-15
-* [Awesome-Cyber-Skills](https://github.com/joe-shenouda/awesome-cyber-skills) ⭐ 4,828 | 🐛 0 | 📅 2026-11-30
+* [Awesome-Cyber-Skills](https://github.com/joe-shenouda/awesome-cyber-skills) ⭐ 4,832 | 🐛 0 | 📅 2026-11-30
 * [Awesome-Pentest-Cheetsheet](https://github.com/coreb1t/awesome-pentest-cheat-sheets) ⚠️ Archived
-* [Penetration-Testing-Tools](https://github.com/mgeeky/Penetration-Testing-Tools) ⭐ 3,052 | 🐛 3 | 🌐 PowerShell | 📅 2023-06-27
+* [Penetration-Testing-Tools](https://github.com/mgeeky/Penetration-Testing-Tools) ⭐ 3,053 | 🐛 3 | 🌐 PowerShell | 📅 2023-06-27
 * [Penetration-Testing](https://github.com/wtsxDev/Penetration-Testing) ⭐ 2,823 | 🐛 20 | 📅 2023-10-18
-* [Aweasome-CyberSecurity](https://github.com/fabionoth/awesome-cyber-security) ⭐ 1,990 | 🐛 33 | 📅 2026-08-20
-* [Awesome-Cyber-Security](https://github.com/okhosting/awesome-cyber-security) ⭐ 809 | 🐛 2 | 📅 2026-12-01
-* [awesome-cybersec](https://github.com/theredditbandit/awesome-cybersec) ⭐ 200 | 🐛 0 | 📅 2026-12-01
-* [Awesome-Security](https://github.com/mbcrump/awesome-security) ⭐ 106 | 🐛 1 | 📅 2023-06-08
+* [Aweasome-CyberSecurity](https://github.com/fabionoth/awesome-cyber-security) ⭐ 1,991 | 🐛 33 | 📅 2026-08-20
+* [Awesome-Cyber-Security](https://github.com/okhosting/awesome-cyber-security) ⭐ 810 | 🐛 2 | 📅 2026-12-01
+* [awesome-cybersec](https://github.com/theredditbandit/awesome-cybersec) ⭐ 200 | 🐛 1 | 📅 2026-12-01
+* [Awesome-Security](https://github.com/mbcrump/awesome-security) ⭐ 107 | 🐛 1 | 📅 2023-06-08
 * [Web-Pentesting-Scratch](https://github.com/PacktPublishing/Learn-Website-Hacking-Penetration-Testing-From-Scratch) ⭐ 24 | 🐛 0 | 📅 2023-01-30
 * [CyberSecurity](https://github.com/harisqazi1/Cybersecurity)
 * [NIST CyberSecurity Resources](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content)
@@ -289,7 +289,7 @@ A common updated repo for all, which  acts as a pyramid for various sub-sets, wa
 
 #### Search Engines - Github
 
-[Awesome-Search-Engines](https://github.com/edoardottt/awesome-hacker-search-engines) ⭐ 11,587 | 🐛 31 | 🌐 Shell | 📅 2026-11-13
+[Awesome-Search-Engines](https://github.com/edoardottt/awesome-hacker-search-engines) ⭐ 11,597 | 🐛 32 | 🌐 Shell | 📅 2026-11-13
 
 ## CyberSecurity Documentaries
 
@@ -357,7 +357,7 @@ Youtube-Playlist - <https://www.youtube.com/watch?v=ZHl0WI32XkY&list=PLLUQRPAOwP
 
 ## Learning Resources!!
 
-* [Infosec-reference-Scada](https://github.com/rmusser01/Infosec_Reference/blob/master/Draft/SCADA.md#talks) ⭐ 6,048 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-17
+* [Infosec-reference-Scada](https://github.com/rmusser01/Infosec_Reference/blob/master/Draft/SCADA.md#talks) ⭐ 6,049 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-17
 * [ICS-Security-Tools](https://github.com/ITI/ICS-Security-Tools) ⭐ 2,091 | 🐛 2 | 🌐 HTML | 📅 2026-11-01
 * [Awesome-IndustryControlSystems](https://github.com/hslatman/awesome-industrial-control-system-security) ⭐ 2,056 | 🐛 23 | 🌐 Python | 📅 2025-10-10
 * [ICS-Pentesting-Tools](https://github.com/kh4sh3i/ICS-Pentesting-Tools) ⭐ 366 | 🐛 2 | 📅 2021-11-01
@@ -412,10 +412,10 @@ Youtube-Playlist - <https://www.youtube.com/watch?v=ZHl0WI32XkY&list=PLLUQRPAOwP
 
 ## Main Resources -
 
-* [RedTeaming-Toolkit](https://github.com/infosecn1nja/Red-Teaming-Toolkit) ⭐ 10,923 | 🐛 15 | 📅 2026-05-07
-* [Awesome-Red-Teaming-Resources](https://github.com/yeyintminthuhtut/Awesome-Red-Teaming) ⭐ 8,169 | 🐛 18 | 📅 2023-12-28
-* [Red-Team-Infrastructure-Wiki](https://github.com/bluscreenofjeff/Red-Team-Infrastructure-Wiki#further-resources) ⭐ 4,564 | 🐛 0 | 📅 2025-10-01
-* [Red-Team-OffensiveSecurity](https://github.com/bigb0sss/RedTeam-OffensiveSecurity) ⭐ 2,324 | 🐛 3 | 🌐 Python | 📅 2026-02-10
+* [RedTeaming-Toolkit](https://github.com/infosecn1nja/Red-Teaming-Toolkit) ⭐ 10,925 | 🐛 15 | 📅 2026-05-07
+* [Awesome-Red-Teaming-Resources](https://github.com/yeyintminthuhtut/Awesome-Red-Teaming) ⭐ 8,171 | 🐛 18 | 📅 2023-12-28
+* [Red-Team-Infrastructure-Wiki](https://github.com/bluscreenofjeff/Red-Team-Infrastructure-Wiki#further-resources) ⭐ 4,565 | 🐛 0 | 📅 2025-10-01
+* [Red-Team-OffensiveSecurity](https://github.com/bigb0sss/RedTeam-OffensiveSecurity) ⭐ 2,325 | 🐛 3 | 🌐 Python | 📅 2026-02-10
 * [Adversary-Emulation-Library](https://github.com/center-for-threat-informed-defense/adversary_emulation_library) ⭐ 2,198 | 🐛 42 | 🌐 C | 📅 2025-05-28
 * [Awesome-Red-Team-Operations](https://github.com/CyberSecurityUP/Awesome-Red-Team-Operations) ⭐ 1,831 | 🐛 8 | 📅 2026-11-23
 * [awesome-red-teaming](https://github.com/an4kein/awesome-red-teaming) ⭐ 102 | 🐛 0 | 📅 2017-11-21
@@ -439,9 +439,9 @@ Youtube-Playlist - <https://www.youtube.com/watch?v=ZHl0WI32XkY&list=PLLUQRPAOwP
 
 ## Main Resources -
 
-* [Owasp-Juice-Shop](https://github.com/juice-shop/juice-shop) ⭐ 14,602 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30 - Helps to learn and deal web vulnerabilities.
-* [Awesome-Web-Security](https://github.com/qazbnm456/awesome-web-security) ⭐ 14,121 | 🐛 34 | 🌐 Python | 📅 2026-11-02
-* [Awesome-Web-Hacking](https://github.com/infoslack/awesome-web-hacking) ⭐ 7,375 | 🐛 31 | 📅 2026-10-29
+* [Owasp-Juice-Shop](https://github.com/juice-shop/juice-shop) ⭐ 14,614 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30 - Helps to learn and deal web vulnerabilities.
+* [Awesome-Web-Security](https://github.com/qazbnm456/awesome-web-security) ⭐ 14,122 | 🐛 33 | 🌐 Python | 📅 2026-11-02
+* [Awesome-Web-Hacking](https://github.com/infoslack/awesome-web-hacking) ⭐ 7,378 | 🐛 31 | 📅 2026-10-29
 * [Web-Checklists](https://github.com/Hari-prasaanth/Web-App-Pentest-Checklist) ⭐ 932 | 🐛 0 | 📅 2022-10-26
 * [Portswigger-Academy](https://portswigger.net) - Practical learning
 * [Web-Application-Pentesting](https://sango667.medium.com/resources-for-web-application-penetration-testing-95f64bb8333f) - Medium writeups for beginners to level-up.
@@ -486,4 +486,4 @@ Youtube-Playlist - <https://www.youtube.com/watch?v=ZHl0WI32XkY&list=PLLUQRPAOwP
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
